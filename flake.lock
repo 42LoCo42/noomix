@@ -87,6 +87,21 @@
         "type": "github"
       }
     },
+    "multiverse": {
+      "locked": {
+        "lastModified": 1793420076,
+        "narHash": "sha256-OXx8ENB9bfKcRLq5szQ6rlr4T1dIV4OCCvxF5x7RE0o=",
+        "owner": "fzakaria",
+        "repo": "nixpkgs-multiverse",
+        "rev": "91a87309e42fe53bc6ce5c0b78ea8bede172cd34",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fzakaria",
+        "repo": "nixpkgs-multiverse",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1767313136,
@@ -121,11 +136,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1793225069,
-        "narHash": "sha256-sx1f99WGrDfJ83KKuQrqGPmot0rnDgmpLJDzpU2oHQQ=",
+        "lastModified": 1793345420,
+        "narHash": "sha256-e/yiZ31gXRROBDcnOtT3YwDQ73NVG9Cepccbt86LIn8=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "e62746b0b472753ef019baceab6f1e2e52014980",
+        "rev": "885ba4d038f10c3d17d7a92e8c3cc185b99c9158",
         "type": "github"
       },
       "original": {
@@ -143,11 +158,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793417767,
-        "narHash": "sha256-FY/DbUVAkMxQYBW8nHdjkzdnIdtVsSPjjxvIWMVdByc=",
+        "lastModified": 1793504253,
+        "narHash": "sha256-jUdT1nlVrLZ+yB02i2JTBggfovVWqXR3IU6bUExsYvQ=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "3daae1929e6dd496d6d7ae5f3183d78c6bc42742",
+        "rev": "689ffe66e265e043ce12353ba08988d5546ed679",
         "type": "github"
       },
       "original": {
@@ -158,14 +173,15 @@
     },
     "obscura": {
       "inputs": {
+        "multiverse": "multiverse",
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1793335463,
-        "narHash": "sha256-5r7SZjk/PvSHZnfC+jbsc1+sdtV+Qwm/pZhJoo0aVQU=",
+        "lastModified": 1793439590,
+        "narHash": "sha256-n4yy1i8lybR2gLbmejnO4Xink/9AMByfjbecB8qERYs=",
         "owner": "42loco42",
         "repo": "obscura",
-        "rev": "67f1092a632c8bac5b116922ca9a4b62d52bd4f4",
+        "rev": "eb2e6ea425fa9251778255999bef74344be195f6",
         "type": "github"
       },
       "original": {
